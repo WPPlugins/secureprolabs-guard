@@ -1,0 +1,10 @@
+SecureProLabs Guard
+Product brand: SecureProLabs.
+
+This distribution is licensed under the GNU General Public License,
+version 2 or, at your option, any later version. See LICENSE.txt.
+
+The plugin uses WordPress APIs and can integrate with independently
+installed form builders. WordPress and the form builders are separate
+projects and are not bundled in this plugin. The GNU GPL text is
+attributed to the Free Software Foundation as stated in LICENSE.txt.
